@@ -19,3 +19,12 @@ I created a separate feature branch to practise:
 - Switching branches
 - Making independent changes
 - Merging branches
+## Understanding Pull Requests
+
+I am learning professional GitHub workflows.
+
+A Pull Request allows developers to:
+- Propose code changes
+- Review code
+- Discuss improvements
+- Merge approved changes
